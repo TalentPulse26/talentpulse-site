@@ -20,13 +20,11 @@
       --accent-grad: linear-gradient(135deg, #48f0df 0%, #22b4ff 100%);
       --glow: 0 0 24px rgba(34, 180, 255, 0.22);
     }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
@@ -38,18 +36,15 @@
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
-
     a {
       color: inherit;
       text-decoration: none;
     }
-
     .container {
       max-width: 1020px;
       margin: 0 auto;
       padding: 0 24px;
     }
-
     /* Navigation */
     header {
       border-bottom: 1px solid var(--border);
@@ -60,14 +55,12 @@
       backdrop-filter: blur(12px);
       z-index: 20;
     }
-
     .nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 16px;
     }
-
     .brand {
       display: flex;
       align-items: center;
@@ -76,7 +69,6 @@
       font-size: 1.02rem;
       letter-spacing: -0.01em;
     }
-
     .brand-logo {
       width: 34px;
       height: 34px;
@@ -85,7 +77,6 @@
       border: 1px solid rgba(72, 240, 223, 0.28);
       box-shadow: 0 0 14px rgba(34, 180, 255, 0.18);
     }
-
     .nav-links {
       display: flex;
       align-items: center;
@@ -93,11 +84,9 @@
       font-size: 0.9rem;
       color: var(--muted);
     }
-
     .nav-links a:hover {
       color: var(--text);
     }
-
     .btn {
       display: inline-block;
       padding: 11px 20px;
@@ -107,41 +96,34 @@
       transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease;
       cursor: pointer;
     }
-
     .btn-lg {
       padding: 14px 32px;
       font-size: 1rem;
     }
-
     .btn-primary {
       background: var(--accent-grad);
       color: #06131a;
       box-shadow: var(--glow);
     }
-
     .btn-primary:hover {
       transform: translateY(-1px);
       box-shadow: 0 0 30px rgba(72, 240, 223, 0.35);
     }
-
     .btn-outline {
       background: rgba(27, 31, 38, 0.85);
       border: 1px solid var(--border);
       color: var(--text);
     }
-
     .btn-outline:hover {
       border-color: var(--blue);
       background: var(--surface-elevated);
     }
-
     /* Hero */
     .hero {
       padding: 84px 0 60px;
       text-align: center;
       position: relative;
     }
-
     .hero-glow {
       position: absolute;
       top: 10px;
@@ -153,7 +135,6 @@
       pointer-events: none;
       z-index: -1;
     }
-
     .pill {
       display: inline-flex;
       align-items: center;
@@ -168,7 +149,6 @@
       margin-bottom: 22px;
       border: 1px solid rgba(72, 240, 223, 0.28);
     }
-
     .pill-dot {
       width: 7px;
       height: 7px;
@@ -176,7 +156,6 @@
       background: var(--cyan);
       box-shadow: 0 0 8px var(--cyan);
     }
-
     h1 {
       font-size: clamp(1.95rem, 4.3vw, 3.15rem);
       line-height: 1.15;
@@ -184,28 +163,24 @@
       max-width: 780px;
       margin: 0 auto 20px;
     }
-
     .gradient-text {
       background: var(--accent-grad);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-
     .hero p {
       color: var(--muted);
       font-size: 1.08rem;
       max-width: 630px;
       margin: 0 auto 32px;
     }
-
     .hero-actions {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
       gap: 14px;
     }
-
     /* ATS Strip */
     .ats-strip {
       padding: 26px 0;
@@ -214,7 +189,6 @@
       background: rgba(14, 17, 21, 0.72);
       text-align: center;
     }
-
     .ats-label {
       font-size: 0.76rem;
       text-transform: uppercase;
@@ -222,7 +196,6 @@
       color: var(--muted);
       margin-bottom: 12px;
     }
-
     .ats-list {
       display: flex;
       justify-content: center;
@@ -232,19 +205,16 @@
       color: #dce4ee;
       font-size: 0.95rem;
     }
-
     /* Sections */
     section {
       padding: 68px 0;
     }
-
     .section-title {
       text-align: center;
       font-size: 1.75rem;
       letter-spacing: -0.02em;
       margin-bottom: 10px;
     }
-
     .section-sub {
       text-align: center;
       color: var(--muted);
@@ -252,13 +222,11 @@
       margin: 0 auto 42px;
       font-size: 0.98rem;
     }
-
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
       gap: 20px;
     }
-
     .card {
       background: linear-gradient(180deg, #1e232b 0%, #171b22 100%);
       border: 1px solid var(--border);
@@ -266,7 +234,6 @@
       border-radius: 14px;
       padding: 26px;
     }
-
     .card-tag {
       font-size: 0.74rem;
       font-weight: 700;
@@ -275,17 +242,53 @@
       color: var(--cyan);
       margin-bottom: 10px;
     }
-
     .card h3 {
       font-size: 1.08rem;
       margin-bottom: 10px;
     }
-
     .card p {
       color: var(--muted);
       font-size: 0.94rem;
     }
-
+    /* Workbook Preview */
+    .preview-box {
+      margin-top: 32px;
+      background: linear-gradient(180deg, #1d222a 0%, #151920 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .preview-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .preview-caption {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .preview-footer {
+      margin-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .preview-footer a {
+      color: var(--cyan);
+      font-weight: 600;
+    }
     /* Onboarding Steps */
     .step-num {
       display: inline-flex;
@@ -301,7 +304,6 @@
       font-weight: 700;
       margin-bottom: 14px;
     }
-
     /* Pricing */
     .pricing-grid {
       display: grid;
@@ -310,7 +312,6 @@
       max-width: 840px;
       margin: 0 auto;
     }
-
     .pricing-box {
       background: linear-gradient(180deg, #1f242d 0%, #161a20 100%);
       border: 1px solid var(--border);
@@ -319,19 +320,16 @@
       display: flex;
       flex-direction: column;
     }
-
     .pricing-box.featured {
       border-color: rgba(72, 240, 223, 0.55);
       box-shadow: 0 0 32px rgba(34, 180, 255, 0.12);
     }
-
     .plan-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 10px;
     }
-
     .plan-name {
       font-size: 0.88rem;
       font-weight: 700;
@@ -339,7 +337,6 @@
       text-transform: uppercase;
       letter-spacing: 0.07em;
     }
-
     .plan-badge {
       font-size: 0.72rem;
       font-weight: 700;
@@ -351,30 +348,25 @@
       padding: 4px 10px;
       border-radius: 999px;
     }
-
     .price {
       font-size: 2.55rem;
       font-weight: 800;
       margin: 12px 0 4px;
       letter-spacing: -0.03em;
     }
-
     .price span {
       font-size: 0.98rem;
       font-weight: 500;
       color: var(--muted);
     }
-
     .plan-desc {
       color: var(--muted);
       font-size: 0.93rem;
       margin-bottom: 22px;
     }
-
     .checklist {
       list-style: none;
     }
-
     .checklist li {
       padding: 7px 0;
       font-size: 0.94rem;
@@ -383,25 +375,21 @@
       align-items: flex-start;
       gap: 10px;
     }
-
     .checklist li::before {
       content: "✓";
       color: var(--cyan);
       font-weight: 700;
     }
-
     .pricing-cta {
       text-align: center;
       margin-top: 34px;
     }
-
     .checkout-note {
       text-align: center;
       color: var(--muted);
       font-size: 0.84rem;
       margin-top: 14px;
     }
-
     /* Founder Note */
     .founder-card {
       max-width: 760px;
@@ -411,33 +399,27 @@
       border-radius: 14px;
       padding: 30px 32px;
     }
-
     .founder-card h3 {
       font-size: 1.15rem;
       margin-bottom: 10px;
     }
-
     .founder-card p {
       color: var(--muted);
       font-size: 0.96rem;
       margin-bottom: 14px;
     }
-
     .founder-sig {
       font-size: 0.92rem;
       color: var(--text);
       font-weight: 600;
     }
-
     .founder-sig a {
       color: var(--cyan);
       font-weight: 500;
     }
-
     .founder-sig a:hover {
       text-decoration: underline;
     }
-
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
@@ -446,7 +428,6 @@
       color: var(--muted);
       font-size: 0.86rem;
     }
-
     .footer-inner {
       display: flex;
       justify-content: space-between;
@@ -454,11 +435,9 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-
     .footer-inner a:hover {
       color: var(--cyan);
     }
-
     @media (max-width: 640px) {
       .nav-links {
         display: none;
@@ -470,7 +449,6 @@
   </style>
 </head>
 <body>
-
   <header>
     <div class="container nav">
       <a class="brand" href="#">
@@ -485,7 +463,6 @@
       <a class="btn btn-primary" href="https://tally.so/r/peDOZy" target="_blank" rel="noopener">Request Sample</a>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="hero-glow" aria-hidden="true"></div>
@@ -504,7 +481,6 @@
         </div>
       </div>
     </section>
-
     <div class="ats-strip">
       <div class="container">
         <div class="ats-label">Direct Live Extraction Across 5 Major ATS Platforms</div>
@@ -517,12 +493,10 @@
         </div>
       </div>
     </div>
-
     <section id="what-you-get">
       <div class="container">
         <h2 class="section-title">What Arrives in Your Inbox Every Day</h2>
         <p class="section-sub">No dashboard to log into and no manual scraping. Just structured requisition data ready to work from.</p>
-
         <div class="grid-3">
           <div class="card">
             <div class="card-tag">3-Tab Tracking</div>
@@ -531,7 +505,6 @@
               Every daily file splits rolling 7-day <strong>NEW</strong> roles, full <strong>ACTIVE REQS</strong>, and <strong>RECENTLY CLOSED</strong> jobs so you know immediately what just opened and what was pulled.
             </p>
           </div>
-
           <div class="card">
             <div class="card-tag">Faster Sourcing</div>
             <h3>Surge Flags &amp; Decision-Maker Links</h3>
@@ -539,7 +512,6 @@
               Each row flags high-velocity hiring surges (20+ open roles) and includes pre-built LinkedIn Boolean strings plus 1-click X-Ray search links to find department hiring leads.
             </p>
           </div>
-
           <div class="card">
             <div class="card-tag">Desktop &amp; Mobile</div>
             <h3>Excel Brief + Live Google Sheet</h3>
@@ -548,14 +520,28 @@
             </p>
           </div>
         </div>
+        <div class="preview-box">
+          <div class="preview-grid">
+            <div class="preview-card">
+              <img src="sheet-preview-main.png" alt="Sample requisition rows with Hiring Surge tags and Boolean search links" />
+              <p class="preview-caption">Requisition rows, Hiring Surge flags, and pre-built sourcing links</p>
+            </div>
+            <div class="preview-card">
+              <img src="sheet-preview-tabs.png" alt="Workbook tabs for New Last 7d, Active Reqs, and Recently Closed roles" />
+              <p class="preview-caption">Organized tabs for New (Last 7d), Active Reqs, and Recently Closed roles</p>
+            </div>
+          </div>
+          <div class="preview-footer">
+            <span>Sample workbook uses example hiring rows—100% async setup, no calls required.</span>
+            <a href="YOUR_DEMO_SHEET_URL" target="_blank" rel="noopener">Open Live Demo Sheet →</a>
+          </div>
+        </div>
       </div>
     </section>
-
     <section id="onboarding" style="padding-top: 12px;">
       <div class="container">
         <h2 class="section-title">How Onboarding Works</h2>
         <p class="section-sub">Setup takes under 2 minutes. Your custom pipeline goes live within 24 hours.</p>
-
         <div class="grid-3">
           <div class="card">
             <div class="step-num">1</div>
@@ -564,7 +550,6 @@
               Fill out a 2-minute intake form with your target company list and the recipient email address(es) for your daily brief.
             </p>
           </div>
-
           <div class="card">
             <div class="step-num">2</div>
             <h3>Select Plan &amp; Checkout</h3>
@@ -572,7 +557,6 @@
               Right after submitting, you'll be redirected to Dodo Payments to choose the Individual or Team plan via card or Apple Pay. Cancel anytime.
             </p>
           </div>
-
           <div class="card">
             <div class="step-num">3</div>
             <h3>Receive Daily Feeds</h3>
@@ -583,12 +567,10 @@
         </div>
       </div>
     </section>
-
     <section id="pricing" style="padding-top: 12px;">
       <div class="container">
         <h2 class="section-title">Simple Monthly Pricing</h2>
         <p class="section-sub">Custom-built around your target company list. Cancel anytime.</p>
-
         <div class="pricing-grid">
           <!-- Individual Plan -->
           <div class="pricing-box">
@@ -606,7 +588,6 @@
               <li>Pre-indexed LinkedIn Boolean &amp; Hiring Lead links</li>
             </ul>
           </div>
-
           <!-- Team Plan -->
           <div class="pricing-box featured">
             <div class="plan-header">
@@ -625,7 +606,6 @@
             </ul>
           </div>
         </div>
-
         <div class="pricing-cta">
           <a class="btn btn-primary btn-lg" href="https://tally.so/r/ArKOVl" target="_blank" rel="noopener">Start Onboarding &amp; Choose Plan</a>
           <p class="checkout-note">
@@ -634,7 +614,6 @@
         </div>
       </div>
     </section>
-
     <section style="padding-top: 8px;">
       <div class="container">
         <div class="founder-card">
@@ -649,7 +628,6 @@
       </div>
     </section>
   </main>
-
   <footer>
     <div class="container footer-inner">
       <div>&copy; 2026 TalentPulse Intelligence</div>
@@ -658,6 +636,6 @@
       </div>
     </div>
   </footer>
-
 </body>
 </html>
+```[cite: 16]
